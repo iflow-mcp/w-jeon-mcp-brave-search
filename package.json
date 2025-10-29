@@ -1,5 +1,5 @@
 {
-  "name": "@modelcontextprotocol/server-brave-search",
+  "name": "@iflow-mcp/mcp-brave-search",
   "version": "0.6.2",
   "description": "MCP server for Brave Search API integration",
   "license": "MIT",
